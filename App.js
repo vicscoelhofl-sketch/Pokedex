@@ -22,7 +22,7 @@ export default function App() {
 headerTintColor: '#B85C83',
 headerTitleStyle: {
   fontWeight: 'bold',
-},
+},  
         }}
       >
         <Stack.Screen
